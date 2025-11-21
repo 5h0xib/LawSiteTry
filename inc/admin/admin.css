@@ -1,0 +1,215 @@
+.appearance_page_lawyer_lite_guide{
+	background: #fff;
+}
+.header {
+    background: #54bfed;
+    text-align: center;
+    padding: 20px;
+}
+.header p {
+    color: #fff;
+    font-size: 17px;
+}
+.main-button a {
+    background-color: #fff;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 35px;
+    color: #54bfed;
+    text-decoration: none;
+    margin-right: 5px;
+    font-weight: bold;
+}
+.main-button {
+    margin: 35px 0 20px;
+}
+.button-bg .tablink {
+    background: #3b3b3b;
+    border: none;
+    color: #fff;    
+    font-weight: 600;
+    padding: 15px;
+    margin: 16px 5px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 5px 5px #bbb;
+}
+.button-bg{
+    text-align: center;
+}
+.image-docs {
+    width: 50%;
+    float: left;
+}
+.doc-image {
+    width: 45%;
+    float: right;
+    padding: 15px;
+}
+.documentation img,
+.col-4 img {
+    box-shadow: 0 0 13px 7px #ccc;
+    width: 100%;
+}
+.col-4 img {
+    width: 100%;
+}
+.doc-image1{
+    width: 45%;
+    float: left;
+}
+.image-docs1 {
+    width: 50%;
+    float: right;
+}
+.clearfixed {
+    float: left;
+    width: 100%;
+}
+.documentation ul {
+    margin: 6em 2em;
+}
+.tabcontent h3 {
+    text-align: center;
+    font-size: 22px;
+    line-height:1.3;
+}
+.sec-button {
+    text-align: center;
+    margin: 30px;
+}
+.sec-button a {
+    background: #54bfed;
+    color: #000;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 14px;
+}
+.col-4 {
+    width: 47%;
+    float: left;
+    padding: 15px;
+}
+.col-4 h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #000;
+}
+/* Style the tab content (and add height:100% for full page content) */
+.tabcontent {
+    display: none;
+    height: 100%;
+}
+.tab1{
+    display: block;
+}
+.appearance_page_lawyer_lite_guide .notice.notice-success.is-dismissible.get-started{
+    display: none;
+}
+.notice.get-started{
+    background: linear-gradient(to right, #ffffff, #534daf);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.notice.get-started .notice-box h1{
+    font-size: 30px;
+    font-weight: 600;
+}
+.notice.get-started .notice-box .get-start-btn a{
+    padding: 3px 20px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.notice.get-started .notice-box .get-start-btn{
+    display: inline-block;
+}
+.notice.get-started .notice-dismiss:before{
+    color: #ffffff;
+}
+.notice.get-started .buy-button{
+    background-color: #dba617;
+    border-color: #dba617;
+    color: #ffffff;
+    margin-left: 10px;
+}
+
+/* Demo */
+#Demo .demo-info{
+    background-color: #54bfed;
+    box-shadow: 0px 3px 6px #000000;
+    width: 50%;
+    margin: 15px auto 0;
+    padding: 20px;
+}
+#Demo .demo-info .demo-content p, #Demo .demo-info .demo-content{
+    text-align: center;
+    font-size: 15px;
+    line-height: 2;
+}
+#Demo .demo-info .demo-content .view-btn, #Demo .demo-content input.run-import{
+    background-color: #fff;
+    font-size: 16px;
+    padding: 12px 25px;
+    border-radius: 35px;
+    color: #54bfed;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+#Demo .demo-info .demo-content .view-btn:hover, #Demo .demo-content input.run-import:hover{
+    background: #3b3b3b;
+    color: #ffffff;
+}
+.demo-content #setting-error-tgmpa{
+    display: none;
+}
+@media screen and (max-width:720px){
+    .notice.get-started{
+        display: block;
+        text-align: center;
+    }
+}
+/* Added css on get started btn */
+.main-button a:hover {
+    background-color: #3b3b3b;
+    color: #fff;
+}
+.button-bg .tablink:hover {
+   background-color: #54bfed;
+    color: #3b3b3b;  
+}
+/* loader css */
+.importer-box {
+    position: relative;
+    display: inline-block;
+}
+.loader-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit; 
+    opacity: 0.8; 
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    border-radius: 6px;
+    backdrop-filter: blur(2px); 
+}
+.loader-overlay img {
+    width: fit-content;
+    height: 250px;
+    position: absolute;
+    top: -140px;
+    object-fit: cover;
+}
+#Demo .demo-info{
+    height: auto;
+}

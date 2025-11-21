@@ -1,0 +1,97 @@
+.banner-section img, .service-section img {
+    width: 100% !important;
+}
+.banner-section-content {
+    min-height: 550px;
+    width: 40%;
+}
+.banner-section-content {
+    min-height: 550px;
+    width: 40% !important;
+}
+.banner-content-box h1,.banner-section-btn a,
+.service-section h2,.service-section p,.service-btn a {
+    font-family: 'Montserrat', sans-serif;
+}
+.banner-content-box {
+    padding: 21% 21%;
+}
+.banner-content-box h1:before {
+    background-color: aqua;
+    width: 15%;
+    padding: 1px;
+    height: 2px;
+    content: "";
+    margin: 10px auto;
+    position: absolute;
+    left:0%;
+    top: 90%;
+    opacity: 1;
+}
+.banner-content-box h1 {
+    position: relative;
+}
+.banner-section-btn .wp-block-button__link {
+    margin-top: 20% !important;
+}
+.banner-section-btn .wp-block-button__link,.service-btn .wp-block-button__link {
+    border: var(--primary-color) 2px solid;
+    text-decoration: none !important;
+}
+.banner-section-btn .wp-block-button__link {
+    color: #fff !important;
+    padding: 16px 23px;
+    font-weight: 700 !important;
+    position: relative;
+}
+.banner-section-btn .wp-block-button__link:before {
+    content: "\f061";
+    font-family: 'Font Awesome 7 Free';
+    font-weight: 900;
+    position: absolute;
+    left:92%;
+    color: #fff;
+    font-size: 14px;
+}
+ .service-btn .wp-block-button__link:before {
+    content: "\f061";
+    font-family: 'Font Awesome 7 Free';
+    font-weight: 900;
+    position: absolute;
+    color: var(--primary-color);
+    font-size: 15px;
+    left: 80%;
+}
+.service-btn .wp-block-button__link {
+    padding: 7px 60px;
+    font-weight: 600;
+    position: relative;
+}
+.service-section .service-box img{
+    border: 10px solid;
+    color: var(--primary-color);
+}
+.banner-section-btn .wp-block-button__link:hover {
+    background-color: #fff !important;
+    color: var(--primary-color) !important;
+}
+.banner-section-btn .wp-block-button__link:hover::before{
+    color: var(--primary-color) !important;
+}
+.banner-section .wp-block {
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+}
+.service-section p {
+    position: relative;
+}
+.service-section p:before {
+    border-bottom: 2px solid var(--primary-color);
+    width: 20%;
+    position: absolute;
+    content: '';
+    opacity: 1;
+    left: 0;
+    top: 0;
+    bottom: 0;
+} 
